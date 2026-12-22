@@ -14,3 +14,9 @@
 ## 素材
 
 四组动画基于项目提供的 Persona 5 相关视频。第三方画面的再分发授权尚未核实，公开发布前应确认授权或替换为可分发的素材。
+
+## 安装 VS Code 扩展
+
+本地 Windows 版 VS Code 中运行命令 Extensions: Install from VSIX，选择 persona-git-fx-0.1.0.vsix。打开受信任的本地 Git 仓库，按 Ctrl+Shift+P，运行 Persona Git FX: Open Terminal，然后输入 git status。扩展终端可用于其他项目。在该终端输入 git add 会暂存当前目录下的全部改动。每次打开新的项目都可以通过同一命令启动终端。
+
+打包命令：npx @vscode/vsce package --no-dependencies --allow-missing-repository --skip-license

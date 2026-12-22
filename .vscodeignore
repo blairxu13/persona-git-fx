@@ -1,0 +1,5 @@
+.vscode/**
+.git/**
+hello.txt
+.vscodeignore
+*.vsix

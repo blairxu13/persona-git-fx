@@ -1,0 +1,20 @@
+{
+  "name": "persona-git-fx",
+  "displayName": "Persona Git FX",
+  "description": "Play short animations for Git commands in a Windows PowerShell terminal.",
+  "version": "0.1.0",
+  "publisher": "persona-git-fx-local",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": false },
+    "virtualWorkspaces": { "supported": false }
+  },
+  "contributes": {
+    "commands": [
+      { "command": "personaGitFx.openTerminal", "title": "Persona Git FX: Open Terminal" }
+    ]
+  }
+}
