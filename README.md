@@ -1,22 +1,24 @@
 # Persona Git FX
 
-在 Windows 上用 VS Code 打开这个文件夹，新建一个内置终端。看到 Persona ready 后输入 git status 即可预览。需要 Git for Windows 和 Windows PowerShell。首次打开时，VS Code 可能会询问是否信任此工作区，请先查看 .vscode/settings.json 与 .fx/Start.ps1。
+在本地 Windows 或 macOS 的 VS Code 安装 persona-git-fx-0.2.0.vsix。需要 VS Code 1.85 以上、Git 和一个受信任的本地 Git 仓库。
+
+1. 在命令面板选择 Extensions: Install from VSIX，打开安装包。
+2. 打开本地 Git 仓库。在命令面板运行 Persona Git FX: Open Terminal。
+3. 等到终端显示 Persona ready，输入 git status 即可预览。
 
 | 操作 | 动画 |
 | --- | --- |
 | git status | 暴击斜切 |
-| git add . | 雨宫眼睛。在此终端输入 git add 也会暂存当前目录的改动。 |
-| git commit -m "first mission" | 成功创建提交后显示能力提升。先修改 hello.txt 并暂存。 |
-| git switch -c my-feature | 切换分支后显示好感度音符。已有分支可直接用 git switch 分支名。 |
+| git add . | 雨宫眼睛。单独输入 git add 也会暂存当前目录的改动。 |
+| git commit -m "first mission" | 创建提交后显示能力提升。先修改文件并暂存。 |
+| git switch -c my-feature | 切换分支后显示好感度音符。切换到已有分支可用 git switch 分支名。 |
 
-当前版本使用 PowerShell 包装 git.exe，在前台窗口上用 WPF 播放透明 PNG 序列。动画最大宽度为 630 像素。VS Code 源代码管理面板的按钮独立执行 Git，只有配置了此脚本的 PowerShell 命令行会触发动画。
+Windows 使用 Windows PowerShell 与 WPF。macOS 使用专用 zsh 会话及系统自带的 osascript 和 AppKit，动画居中显示在鼠标所在屏幕上。录制时请先用整个显示器捕获试录 git status。运行 git --version 可以检查本机 Git。
 
-## 素材
+扩展通过专用终端接收命令。VS Code 源代码管理按钮独立执行 Git。仓库中保留了早期 Windows 演示的工作区配置。
 
-四组动画基于项目提供的 Persona 5 相关视频。第三方画面的再分发授权尚未核实，公开发布前应确认授权或替换为可分发的素材。
+## 打包
 
-## 安装 VS Code 扩展
+npx @vscode/vsce package --no-dependencies --allow-missing-repository --skip-license
 
-本地 Windows 版 VS Code 中运行命令 Extensions: Install from VSIX，选择 persona-git-fx-0.1.0.vsix。打开受信任的本地 Git 仓库，按 Ctrl+Shift+P，运行 Persona Git FX: Open Terminal，然后输入 git status。扩展终端可用于其他项目。在该终端输入 git add 会暂存当前目录下的全部改动。每次打开新的项目都可以通过同一命令启动终端。
-
-打包命令：npx @vscode/vsce package --no-dependencies --allow-missing-repository --skip-license
+四组动画来自本项目提供的视频，公开再分发前须确认素材授权或替换素材。
