@@ -48,7 +48,7 @@ function run(argv) {
         const start = Date.now();
         let previous = -1;
         while (true) {
-            const index = Math.floor((Date.now() - start) * 30 / 1000);
+            const index = Math.floor((Date.now() - start) * 20 / 1000);
             if (index >= frames.length) break;
             if (index !== previous) {
                 image.setImage(frames[index]);

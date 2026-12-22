@@ -2,7 +2,7 @@
   "name": "persona-git-fx",
   "displayName": "Persona Git FX",
   "description": "Play short animations for Git commands in a dedicated Windows or macOS terminal.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "persona-git-fx-local",
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Other"],

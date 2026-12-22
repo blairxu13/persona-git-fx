@@ -55,7 +55,7 @@ function Show-CommitFxAnimation($target, $effect) {
     $clock = [Diagnostics.Stopwatch]::new()
     $loop = New-Object Windows.Threading.DispatcherFrame
     $timer.Add_Tick({
-        $index = [int][Math]::Floor($clock.Elapsed.TotalSeconds*30)
+        $index = [int][Math]::Floor($clock.Elapsed.TotalSeconds*20)
         if ($index -ge $frames.Count -or [CommitFxWindow]::GetForegroundWindow() -ne $target) {
             $loop.Continue = $false
         } else { $picture.Source = $frames[$index] }

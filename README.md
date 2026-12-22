@@ -1,6 +1,6 @@
 # Persona Git FX
 
-在本地 Windows 或 macOS 的 VS Code 安装 persona-git-fx-0.2.0.vsix。需要 VS Code 1.85 以上、Git 和一个受信任的本地 Git 仓库。
+在本地 Windows 或 macOS 的 VS Code 安装 persona-git-fx-0.2.1.vsix。需要 VS Code 1.85 以上、Git 和一个受信任的本地 Git 仓库。
 
 1. 在命令面板选择 Extensions: Install from VSIX，打开安装包。
 2. 打开本地 Git 仓库。在命令面板运行 Persona Git FX: Open Terminal。
