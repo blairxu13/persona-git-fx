@@ -1,0 +1,11 @@
+{
+  "workbench.startupEditor": "terminal",
+  "terminal.integrated.profiles.windows": {
+    "Persona Git": {
+      "path": "${env:windir}\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "args": ["-NoLogo", "-NoProfile", "-STA", "-NoExit", "-ExecutionPolicy", "Bypass", "-Command", ". (Join-Path $env:PERSONA_DEMO_DIR '.fx/Start.ps1')"],
+      "env": {"PERSONA_DEMO_DIR": "${workspaceFolder}"}
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Persona Git"
+}
