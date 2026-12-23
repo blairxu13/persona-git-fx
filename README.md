@@ -2,7 +2,7 @@
 
 Play short animations when you stage files, commit changes, check status, or switch branches in a dedicated VS Code terminal.
 
-**[Download Persona Git FX 0.2.1 for Windows and Mac](downloads/persona-git-fx-0.2.1.vsix?raw=true)**
+**[Download Persona Git FX 0.2.1 for Windows and Mac](https://raw.githubusercontent.com/blairxu13/persona-git-fx/main/downloads/persona-git-fx-0.2.1.vsix)**
 
 ## Install and try it
 
@@ -16,4 +16,5 @@ Requires VS Code 1.85 or later and Git. Windows uses Windows PowerShell. The mac
 For the full project, use **Code → Download ZIP** or clone this repository.
 
 ## 中文安装说明
+
 
